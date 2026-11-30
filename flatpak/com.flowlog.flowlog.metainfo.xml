@@ -16,12 +16,32 @@
     </p>
   </description>
   <launchable type="desktop-id">com.flowlog.flowlog.desktop</launchable>
+  <developer id="io.github.isyourbrainfoss">
+    <name>isyourbrainfoss</name>
+  </developer>
   <url type="homepage">https://github.com/isyourbrainfoss/Flowlog</url>
   <url type="bugtracker">https://github.com/isyourbrainfoss/Flowlog/issues</url>
   <provides>
     <binary>flowlog</binary>
   </provides>
   <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://isyourbrainfoss.github.io/Flowlog/images/live-light.jpg</image>
+      <caption>Live pressure, weight and flow while brewing</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://isyourbrainfoss.github.io/Flowlog/images/live-brewing.jpg</image>
+      <caption>A shot in progress</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://isyourbrainfoss.github.io/Flowlog/images/more.jpg</image>
+      <caption>More: history, beans and settings</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.0.8" date="2026-11-21"/>
+  </releases>
   <supports>
     <control>pointing</control>
     <control>keyboard</control>
